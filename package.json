@@ -1,0 +1,22 @@
+{
+  "name": "vk-booking",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "db:init": "node --env-file=.env init.js",
+    "demo": "node --env-file=.env demo.js",
+    "test": "node --test test.js vk.test.js",
+    "test:mysql": "node --env-file=.env --test mysql.test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.27.0",
+    "node-vk-bot-api": "^3.5.0"
+  },
+  "overrides": {
+    "axios": "^1.16.0"
+  }
+}
